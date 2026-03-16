@@ -55,3 +55,8 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
 end
+gem 'dartsass-rails' 
+gem 'bootstrap', '~> 5.3.0'
+gem 'devise'
+gem 'sassc-rails'
+gem 'sass-rails'
